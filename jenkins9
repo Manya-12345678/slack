@@ -71,7 +71,7 @@ pipeline {
         }
         unstable {
             slackSend(
-                channel: 'C0CU3DCMT9S',
+                channel: 'C0CUCRBAL65',
                 color: 'warning',
                 message: "⚠️ *UNSTABLE:* Job `${env.JOB_NAME}` [#${env.BUILD_NUMBER}] finished with test warnings or failures.\n<${env.BUILD_URL}|View Build>"
             )
